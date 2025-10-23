@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AYM1 - المتجر</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.png" alt="aym1 logo" class="logo">
+        <span class="brand-name">aym1</span>
+      </a>
+      <nav class="main-nav">
+        <a href="index.html">الرئيسية</a>
+        <a href="services.html">خدمات</a>
+        <a href="shop.html">المتجر</a>
+        <a href="contact.html">اتصل بنا</a>
+      </nav>
+      <div class="header-actions">
+        <button id="cart-btn" class="btn outline">السلة (<span id="cart-count">0</span>)</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>مرحبا بكم في <span>aym1</span></h1>
+          <p>متجر إلكتروني وخدمات تصميم مواقع وهوية بصرية احترافية — الحلّ الكامل للوجود الرقمي ديالك.</p>
+          <div class="hero-cta">
+            <a href="services.html" class="btn">شوف الخدمات</a>
+            <a href="shop.html" class="btn ghost">تسوق الآن</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="assets/hero-product.png" alt="hero">
+        </div>
+      </div>
+    </section>
+
+    <section class="features container">
+      <article>
+        <h3>خدمات تصميم مواقع</h3>
+        <p>تصميم مواقع حديثة، سريعة، ومتجاوبة مع جميع الأجهزة.</p>
+      </article>
+      <article>
+        <h3>تصميم لوجوهات</h3>
+        <p>هوية بصرية محترفة تمثل علامتك بشكل قوي.</p>
+      </article>
+      <article>
+        <h3>متجر إلكتروني متكامل</h3>
+        <p>بيع خدماتك ومنتجاتك بسهولة مع سلة شراء ودفع تجريبي.</p>
+      </article>
+    </section>
+
+    <section class="products-preview container">
+      <h2>منتجات مختارة</h2>
+      <div id="products-grid" class="grid">
+        <!-- populated by js -->
+      </div>
+      <div class="center">
+        <a href="shop.html" class="btn">عرض المتجر كامل</a>
+      </div>
+    </section>
+
+    <section class="testimonials container">
+      <h2>آراء زبناء</h2>
+      <p>"خدمة ممتازة والنتيجة احترافية" — عميل سعيد</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> aym1 — جميع الحقوق محفوظة</div>
+      <div>البريد: aymanpla5399@gmail.com | الهاتف: 0705050446</div>
+    </div>
+  </footer>
+
+  <div id="cart-modal" class="cart-modal">
+    <div class="cart-panel">
+      <button id="close-cart" class="close">×</button>
+      <h3>السلة</h3>
+      <div id="cart-items"></div>
+      <div class="cart-summary">
+        <div>المجموع: <strong id="cart-total">0</strong> د.م</div>
+        <button id="checkout-btn" class="btn">شراء (تجريبي)</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

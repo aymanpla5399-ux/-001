@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AYM1 - اتصل بنا</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header small">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.png" alt="aym1 logo" class="logo">
+        <span class="brand-name">aym1</span>
+      </a>
+      <nav class="main-nav">
+        <a href="index.html">الرئيسية</a>
+        <a href="services.html">خدمات</a>
+        <a href="shop.html">المتجر</a>
+        <a href="contact.html">اتصل بنا</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container contact-page">
+    <h1>تواصل معانا</h1>
+    <p>البريد: <strong>aymanpla5399@gmail.com</strong></p>
+    <p>الهاتف: <strong>0705050446</strong></p>
+
+    <form id="contact-form" class="contact-form">
+      <label>الاسم</label>
+      <input type="text" id="c-name" required>
+      <label>الإيميل</label>
+      <input type="email" id="c-email" required>
+      <label>الرسالة</label>
+      <textarea id="c-msg" rows="6" required></textarea>
+      <button type="submit" class="btn">إرسال</button>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year-contact"></span> aym1</div>
+      <div>aymanpla5399@gmail.com | 0705050446</div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year-contact').innerText = new Date().getFullYear();
+    document.getElementById('contact-form').addEventListener('submit', function(e){
+      e.preventDefault();
+      alert('تم إرسال الرسالة (تجريبي) وسنرد عليك عبر الإيميل.');
+      this.reset();
+    });
+  </script>
+</body>
+</html>
